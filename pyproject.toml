@@ -1,0 +1,26 @@
+[project]
+name = "ru-fca-analysis"
+version = "1.0.0"
+description = "Data pipeline and figures for the RU-FCA serving-line layout and kitchen production planning projects"
+requires-python = ">=3.12"
+readme = "README.md"
+dependencies = [
+  "numpy>=2.0",
+  "pandas>=2.2",
+  "scipy>=1.13",
+  "matplotlib>=3.9",
+  "seaborn>=0.13",
+  "pillow>=10.0",
+]
+
+[tool.ruff]
+line-length = 140
+extend-exclude = ["kitchen-production-planning/docs/archive"]
+
+[tool.ruff.lint]
+# The analysis scripts are written in a compact style (several statements per
+# line), so lint only for real defects: syntax errors and pyflakes checks.
+select = ["E9", "F"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

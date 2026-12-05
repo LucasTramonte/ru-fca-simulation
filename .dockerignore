@@ -1,0 +1,15 @@
+.git
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+declaracao-anuencia-*.pdf
+*.fsm
+*.sqlite
+*.xlsx
+*.docx
+serving-line-layout/
+kitchen-production-planning/docs/
+shared/ru-data/*.pdf
+shared/photos-and-plans/

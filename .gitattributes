@@ -1,0 +1,10 @@
+* text=auto
+*.fsm binary
+*.xlsx binary
+*.docx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.sh text eol=lf
+Makefile text eol=lf
+Dockerfile text eol=lf

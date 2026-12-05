@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "University Restaurant Study: Serving-Line Layout and Kitchen Production Planning"
+type: dataset
+abstract: >-
+  Two university projects on the University Restaurant of FCA/Unicamp (Limeira):
+  a layout redesign of the serving line and a FlexSim simulation of the kitchen
+  with production scenarios, plus the data pipeline behind them.
+authors:
+  - family-names: "Mora Moreira"
+    given-names: "Gabriel Henrique"
+  - family-names: "Antico Marques"
+    given-names: "Leonardo"
+  - family-names: "Tramonte"
+    given-names: "Lucas"
+  - family-names: "Landivar Silva"
+    given-names: "Marco Gabriel"
+  - family-names: "Schacht Iwankiw"
+    given-names: "Pedro"
+  - family-names: "Mussolin"
+    given-names: "Rodrigo"
+date-released: "2026-12-04"
+keywords:
+  - FlexSim
+  - discrete-event simulation
+  - production planning and control
+  - factory layout
+  - university restaurant

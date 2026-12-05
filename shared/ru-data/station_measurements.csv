@@ -1,0 +1,18 @@
+Dados reais do RU da FCA,,,,,,,
+,,,,,,,
+Medições de tempo de atendimento em cada estação (segundos) ,,,,,,,
+Edite as células em azul; a coluna H alimenta o Relatório A3.,,,,,,,
+Estação,Amostra 1,Amostra 2,Amostra 3,Amostra 4,Amostra 5,Amostra 6,Média (s)
+Estação 1,"42,14","48,05","69,51","50,57","41,18","58,66","51,69"
+Estação 2,"21,53","16,67","12,58","9,80","21,69","15,93","16,37"
+,,,,,,,
+,,,,,,,
+Registro do tempo de chegada dos clientes por horário,,,,,,,
+,,,,,,,
+Horário de chegada,Média,Quarta (02/12),Quinta (26/11),Sexta (27/11),,,
+11h00,108,61,190,74,,,
+11h30,86,64,97,96,,,
+12h00,131,54,226,114,,,
+12h30,89,113,126,27,,,
+13h00,69,55,123,28,,,
+13h30,100,54,108,137,,,

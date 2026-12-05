@@ -1,0 +1,18 @@
+services:
+  pipeline:
+    build: .
+    image: ru-fca-analysis
+    command: make pipeline
+    volumes:
+      - ./kitchen-production-planning/data:/app/kitchen-production-planning/data
+      - ./kitchen-production-planning/figures:/app/kitchen-production-planning/figures
+  check:
+    build: .
+    image: ru-fca-analysis
+    command: make check
+  dashboards:
+    build: .
+    image: ru-fca-analysis
+    command: make dashboards
+    volumes:
+      - ./kitchen-production-planning/simulation-results:/app/kitchen-production-planning/simulation-results

@@ -1,0 +1,69 @@
+,,,,,,,,,
+,Título: Projeto de alteração de layout no Restaurante Universitário (RU) da FCA,,,Data: ,Responsável:,,,,
+,,,,Data de Aprovação:,Gerente que aprovou:,,,,
+,,,,,,,,,
+,1. Considerações Iniciais:,,,5. Proposta de Melhoria:,,,,,
+,"• Objeto de estudo: Restaurante Universitário (RU) do Campus II da Unicamp, em Limeira/SP.
+• Contexto: atendimento a centenas de pessoas nos horários de almoço e jantar.
+• Problema: formação de filas e aumento do tempo de espera nos períodos de maior movimento.
+• Escopo: análise do micro layout e do fluxo de atendimento na área de servimento das refeições.",,,"1. Duplicar a Estação 2: adicionar outra estação com as mesmas funcionalidades, ampliando a capacidade de atendimento.
+3. Reorganizar o layout: posicionar a Estação 2 adjacente à Estação 1, reduzindo o deslocamento dos clientes.",,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,2. Situação Atual:,,,6. Plano de Ação (O que? Quem? Quando?):,,,,,
+,Fluxo atual: Chegada → Estação 1 → Estação 2 → Saída para as mesas,,,O que (What),Por que (Why),Onde (Where),Quem (Who),Como (How),Custo (How much)
+,"• Estação 1 (6 recursos): bandeja, talheres, prato, salada, arroz e feijão – 2 clientes ao mesmo tempo em cada recurso.
+• Estação 2 (2 recursos): proteína e guarnição – 1 cliente por vez em cada recurso.
+• Demanda: média de 582 clientes por dia.
+• Picos de chegada: 11h–11h30 | 12h–12h30 | 13h30–14h (nota 6).
+• Tempo médio de atendimento (média de 6 medições por estação):",,,"1. Duplicação da estação de servimento de proteína: instalar segunda estrutura de atendimento, com adição de uma cuba e de um funcionário. ",Eliminar o gargalo na estação de proteína,Salão principal do RU,Equipe de Projetos do restaurante universitário,Adição de uma cuba a e um funcionário a mais na seção de proteína,"R$ 2000/mês
+"
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,"2. Redesenho do fluxo de entrada e saída: implantar sinalização tátil/visual e organizadores de fila, evitando cruzamentos e conflitos entre pedestres. ",Evitar cruzamento de pedestres e entrechoques,Área de circulação entre as estações ,Grupo de Trabalho ER808,Sinalização tátil/visual e organizadores de fila,"
+R$ 800
+
+"
+,,,,,,,,,
+,,,,,,,,,
+,Tempo médio - Estação 1,Tempo médio - Estação 2,,,,,,,
+,"51,69 s por usuário","16,37 s por usuário",,"3. Reorganizar o layout: posicionar a Estação 2 adjacente à Estação 1, em linha.",Reduzir o deslocamento dos clientes entre as estações e eliminar cruzamentos.,Área de servimento,Grupo de Trabalho ER808,Realocar balcões existentes conforme o layout validado no FlexSim,A definir
+,,,,,,,,,
+,,,,,,,,,
+,,,,4.  Simular o cenário proposto no FlexSim antes de implantar.,"Validar o ganho de vazão e a redução da fila sem interferir no atendimento real, comparando o cenário atual com o proposto.","Simulação da área de servimento do RU
+
+
+
+",Grupo de Trabalho ER808,"Alimentar o modelo com os tempos medidos e as chegadas; rodar cenário atual x proposto e comparar fila média, tempo no sistema e throughput nos dashboards",Sem custo direto (software já usado na disciplina)
+,3. Objetivo:,,,,,,,,
+,"• Reduzir o tempo de permanência nas filas.
+• Aumentar a capacidade de atendimento (throughput) nos horários de pico.
+• Reorganizar o fluxo de circulação, eliminando deslocamentos e cruzamentos desnecessários.",,,5. Medir os resultados após a implantação.,Confirmar a redução do tempo de fila e o aumento do throughput frente ao cenário atual e ao simulado.,"RU, nos picos (11h–11h30, 12h–12h30, 13h30–14h)",Grupo de Trabalho ER808,Cronometrar ao menos 6 amostras por estação e contar tempo em fila; comparar com os indicadores da seção 7,"Sem custo (cronômetro e planilha)
+
+
+"
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,4. Análise:,,,7. Acompanhamento/Indicadores:,,,,,
+,"• Estação 1: tempo médio de 51,69 s, considerando 6 recursos equivalentes: ≈ 8,6 s por recurso. Atendimento de 2 clientes simultâneos por recurso.
+Se a cada 8,6 segundos saem 2 clientes, a estação 1 tem vazão de 0,23 clientes/segundo
+
+• Estação 2: tempo médio de 9,41 s, considerando 2 recursos equivalentes: ≈ 8,2 s por recurso. Atendimento de 1 cliente por recurso. 
+Se a cada 4,71 segundos sai 1 cliente, a estação 2 tem vazão de 0,21 clientes/segundo
+",,,"Duplicação da Estação 2
+Aumento da vazão da estação",Medição do novo modelo:,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,"CONCLUSÃO: a Estação 2 é o gargalo da operação, provocando acúmulo de usuários e aumentando o tempo de espera na fila.",,,,,,,,
